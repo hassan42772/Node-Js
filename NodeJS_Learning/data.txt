@@ -1,1 +1,0 @@
-The result of 45 + 32 is 77
